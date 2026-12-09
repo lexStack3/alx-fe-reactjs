@@ -1,7 +1,12 @@
 function Footer() {
     return (
-        <footer>
-            <p>© 2023 City Lovers</p>
+        <footer
+            style={{
+                padding: '20px',
+                backgroundColor: 'lightblue'
+            }}
+        >
+            <p style={{ color: 'white', fontWeight: '700' }}>© 2023 City Lovers</p>
         </footer>
     )
 }
