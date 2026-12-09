@@ -15,6 +15,9 @@ import Footer from './components/Footer'
 // Task 2
 import UserProfile from './components/UserProfile'
 
+// Task 4
+import Counter from './components/Counter'
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -22,7 +25,9 @@ function App() {
     <>
       <Header />
       <UserProfile />
-      <MainContent />
+      <MainContent>
+        <Counter />
+      </MainContent>
       <Footer />
     </>
   )
