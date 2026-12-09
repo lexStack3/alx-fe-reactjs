@@ -4,6 +4,8 @@
     <img src="./public/Styling_States_Rendering_Routes_and_Hooks.jpg" alt="" width="500" style="border-radius: 50%"/> 
 </div>
 
+![React](./public/Styling_States_Rendering_Routes_and_Hooks.jpg)
+
 In the **Styling, States, Rendering, Routes, and Hooks** project, we will enhance a React application by applying inline CSS styling, managing state with hooks, implementing routing, and refactoring to use the Context API. This project is designed for novice learners who aim to build robust and well-structured React applications. By the end of this project, you will have a comprehensive understanding of React's core concepts and best practices for creating interactive and maintainable web applications.
 
 ## Learning Objectives
