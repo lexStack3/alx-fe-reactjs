@@ -1,4 +1,4 @@
-# Styling, State, Rendering, Routes and Hooks
+<h1 align="center">Styling, State, Rendering, Routes and Hooks</h1>
 
 <p align="center">
   <img
