@@ -1,6 +1,6 @@
-# Recipe Sharing Application - State Management in React\*
+<h1 align=center >Recipe Sharing Application - State Management in React</h1>
 
-![Recipe Sharing Application Logo](./public/Recipe_Sharing_App_logo.png)
+<img align=center src="./public/Recipe_Sharing_App_logo.png" alt="Recipe Sharing Application Logo" width="500">
 
 In this "State Management in React" project, I will learn to manage state effectively in a React application using Zustand. This project will cover essential concepts and techniques for state management, culminating in the creation of a Recipe Sharing Application. By integrating Zustand, I will enhance my ability to manage complex state interactions in a scalable and maintainable way.
 
