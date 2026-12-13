@@ -1,19 +1,25 @@
-# React + Vite
+# Recipe Sharing Application - State Management in React\*
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Recipe Sharing Application Logo](./public/Recipe_Sharing_App_logo.png)
 
-Currently, two official plugins are available:
+In this "State Management in React" project, I will learn to manage state effectively in a React application using Zustand. This project will cover essential concepts and techniques for state management, culminating in the creation of a Recipe Sharing Application. By integrating Zustand, I will enhance my ability to manage complex state interactions in a scalable and maintainable way.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Learning Objectives
 
-## React Compiler
+By the end of this project, I should be able to:
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### 1. Understand and Utilize Zustand for State Management:
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+- Learn the basic of Zustand and how to integrate it into a React application for efficient state management.
 
-## Expanding the ESLint configuration
+### 2. Manage State with Zustand:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Implement and manage application state using Zustand, including creating stores and deleting state actions.
+
+### 3. Explore Advanced Zustand Features:
+
+- Utilize advanced features of Zustand to handle more complex state management scenarios.
+
+### 4. Build a Todo List Application Using Zustand:
+
+- Apply my knowledge by building a functional Recipe Sharing Application that includes adding, editing, deleting, and managing recipes using Zustand for state management.
