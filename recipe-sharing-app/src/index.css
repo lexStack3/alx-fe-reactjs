@@ -11,8 +11,8 @@
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
@@ -108,4 +108,253 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+/* =================== MAIN ==================== */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: #00356b;
+  font-weight: 700;
+}
+
+p,
+.listed-recipes {
+  color: #00356b;
+  text-decoration: none;
+}
+
+.listed-recipes:hover {
+  color: hsl(210, 100%, 21%);
+}
+
+header {
+  background-color: #00356b;
+  display: flex;
+  justify-content: space-between;
+  max-height: 10vh;
+  border-bottom: 5px solid red;
+}
+
+header section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  font-size: 1rem;
+}
+
+.navbar {
+  gap: 40px;
+}
+
+a {
+  text-decoration-line: none;
+  font-size: 1rem;
+  color: hsl(60, 67%, 80%);
+  font-weight: 500;
+  padding: 10px;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+a:active {
+  color: #0f6cc9;
+}
+
+/* CARD STYLES */
+.card-style {
+  background-color: hsl(210, 100%, 10%);
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0 1em 1em;
+  border-radius: 10px;
+}
+.card-style > p,
+.form-container textarea {
+  background-color: whitesmoke;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 15rem;
+  text-align: left;
+  padding: 0.5em;
+  border-radius: 10px;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+}
+
+.controllers-container,
+.form-container {
+  display: flex;
+  justify-content: space-around;
+  width: 50%;
+}
+
+.container-buttons {
+  background-color: hsl(210, 100%, 10%);
+  padding: 1rem;
+  width: 30%;
+  color: whitesmoke;
+  font-size: 1rem;
+  border-radius: 15px;
+  border: none;
+}
+
+.del-btn {
+  background-color: #9a2c2c;
+  cursor: pointer;
+}
+.del-btn:hover {
+  color: hsl(210, 100%, 10%);
+}
+
+.del-btn:active {
+  color: hsl(210, 100%, 20%);
+  font-weight: 700;
+}
+
+.update-btn {
+  background-color: hsl(126, 67%, 80%);
+  color: #08060d;
+}
+
+.form-container {
+  background-color: hsl(210, 100%, 10%);
+  padding: 1rem;
+  gap: 1rem;
+  border-radius: 5px;
+  flex-direction: column;
+  border-radius: 15px;
+}
+
+.form-container input {
+  text-align: center;
+  font-size: 2rem;
+  color: #00356b;
+  font-weight: 700;
+  background-color: hsl(210, 100%, 10%);
+  border: none;
+}
+
+.form-container input:active {
+  border: 1px solid gray;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.form-container textarea {
+  color: #00356b;
+  font-size: 0.8rem;
+  min-width: 100%;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.form-container button {
+  padding: 0.5rem;
+  background-color: hsl(126, 67%, 80%);
+  color: hsl(210, 100%, 10%);
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+.list-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+table {
+  border-radius: 15px;
+  width: 70%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  background-color: #6b6375;
+}
+
+caption {
+  font-size: 2rem;
+  margin: 2rem;
+  font-weight: 700;
+  color: hsl(210, 100%, 10%);
+}
+
+thead,
+th {
+  background-color: hsl(210, 100%, 10%);
+  color: white;
+  padding: 1rem;
+}
+
+tr,
+td {
+  padding: 0.8rem;
+  border-bottom: 1px solid yellow;
+}
+
+td:first-child {
+  background-color: hsl(210, 100%, 10%);
+  width: 30%;
+}
+td:nth-child(even) {
+  width: 70%;
+}
+
+td {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+td:first-child:hover {
+  background-color: hsl(210, 100%, 20%);
+}
+
+.create-btn {
+  background-color: hsl(210, 100%, 20%);
+  border-radius: 5px;
+  margin: 2rem;
+  padding: 0.8rem;
+}
+
+/* =================== MAINCONTENT ==================== */
+main {
+  min-height: 86vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =================== FOOTER ==================== */
+footer {
+  border-top: 5px solid hsl(60, 67%, 80%);
+  color: hsl(60, 67%, 80%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  max-height: 10vh;
 }
