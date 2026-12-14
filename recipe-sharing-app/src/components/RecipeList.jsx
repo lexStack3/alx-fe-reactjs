@@ -1,8 +1,16 @@
 import { useRecipeStore } from "../store/useRecipeStore";
 import { Link } from "react-router-dom";
+import { useEffect } from "react";
 
 const RecipeList = () => {
     const recipes = useRecipeStore(state => state.recipes);
+    const searchTerm = useRecipeStore(state => state.searchTerm);
+    const setFilteredRecipes = useRecipeStore(state => state.setFilteredRecipes)
+    const filteredRecipes = useRecipeStore(state => state.filteredRecipes);
+
+    useEffect(() => {
+        setFilteredRecipes();
+    }, [searchTerm, recipes, setFilteredRecipes])
 
     return (
         <div className="list-container">
@@ -19,7 +27,7 @@ const RecipeList = () => {
                     </tr>
                 </thead>
                 <tbody>
-                    {recipes.map(recipe => (
+                    {filteredRecipes.map(recipe => (
                         <tr key={recipe.id}>
                             <td><Link to={`/recipes/${recipe.id}`}>{recipe.title}</Link></td>
                             <td>{recipe.description}</td>

@@ -110,6 +110,22 @@ code {
   background: var(--code-bg);
 }
 
+.search-bar {
+  padding: 0.7em;
+  width: 50%;
+  background-color: hsl(210, 100%, 40%);
+  border: none;
+  border-radius: 5px;
+}
+
+.search-bar::placeholder {
+  color: rgba(255, 255, 255, 0.534);
+}
+
+.navbar {
+  width: 50%;
+}
+
 /* =================== MAIN ==================== */
 
 * {
